@@ -98,16 +98,15 @@ a:focus-visible {
 	display: flex;
 	width: 100%;
 	align-items: center;
-	justify-content: space-between;
+	justify-content: center;
 	gap: 24px;
 	padding: 24px clamp(24px, 6vw, 88px);
 }
 
 .header__left {
-	position: absolute;
-	top: 24px;
-	left: 50%;
-	transform: translateX(-50%);
+	display: flex;
+	justify-content: center;
+	transform: translateY(-48px);
 }
 
 .brand {
@@ -116,8 +115,8 @@ a:focus-visible {
 
 .brand__logo {
 	display: block;
-	width: 112px;
-	height: 112px;
+	width: 204.4px;
+	height: 204.4px;
 	object-fit: contain;
 	filter: drop-shadow(0 7px 18px rgba(0, 0, 0, .2));
 }
@@ -133,13 +132,15 @@ a:focus-visible {
 .header__social {
 	display: flex;
 	align-items: center;
-	gap: 12px;
+	justify-content: center;
+	gap: 38.6px;
+	margin: 47px auto 0;
 }
 
 .header__social a {
 	display: flex;
-	width: 46px;
-	height: 46px;
+	width: 55.2px;
+	height: 55.2px;
 	align-items: center;
 	justify-content: center;
 	border: 1px solid rgba(211, 174, 112, .48);
@@ -159,13 +160,18 @@ a:focus-visible {
 }
 
 .header__social .fa {
-	font-size: 18px;
+	color: #458CCC;
+	font-size: 21.6px;
 }
 
 .hero__content {
+	position: absolute;
+	top: 45%;
+	left: 50%;
 	width: min(760px, 100%);
-	margin-top: 20px;
+	margin: 0;
 	text-align: center;
+	transform: translateX(-50%);
 }
 
 .eyebrow {
@@ -188,6 +194,7 @@ a:focus-visible {
 }
 
 .hero h1 {
+	position: relative;
 	margin: 0;
 	font-family: "Playfair Display", Georgia, serif;
 	font-size: clamp(42px, 6vw, 76px);
@@ -195,6 +202,8 @@ a:focus-visible {
 	letter-spacing: -.04em;
 	line-height: 1.12;
 	text-shadow: 0 4px 24px rgba(0, 0, 0, .22);
+	transform: translateY(-50%);
+	margin-bottom: -.56em;
 }
 
 .hero h1 em {
@@ -395,30 +404,27 @@ a:focus-visible {
 	}
 
 	.header__left {
-		top: 19px;
+		transform: translateY(-24px);
 	}
 
 	.brand__logo {
-		width: 82px;
-		height: 82px;
-	}
-
-	.header__location {
-		font-size: 9px;
-	}
-
-	.header__social {
-		gap: 8px;
+		width: 149.8px;
+		height: 149.8px;
 	}
 
 	.header__social a {
-		width: 39px;
-		height: 39px;
-		font-size: 15px;
+		width: 46.8px;
+		height: 46.8px;
+		font-size: 18px;
+	}
+
+	.header__social {
+		gap: 10.4px;
+		margin-top: 24px;
 	}
 
 	.header__social .fa {
-		font-size: 16px;
+		font-size: 19.2px;
 	}
 
 	.hero {
@@ -438,7 +444,7 @@ a:focus-visible {
 	}
 
 	.hero__content {
-		margin-top: 12px;
+		margin: 0;
 	}
 
 	.eyebrow {
@@ -509,17 +515,15 @@ a:focus-visible {
 	}
 
 	.header__social {
-		gap: 6px;
+		gap: 7.8px;
 	}
 
 	.header__social a {
-		width: 35px;
-		height: 35px;
+		width: 42px;
+		height: 42px;
 	}
 
-	.header__location {
-		font-size: 8px;
-	}
+
 
 }
 
