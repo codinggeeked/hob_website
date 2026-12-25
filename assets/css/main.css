@@ -134,7 +134,7 @@ a:focus-visible {
 	align-items: center;
 	justify-content: center;
 	gap: 38.6px;
-	margin: 24px auto 0;
+	margin: 36px auto 0;
 }
 
 .header__social a {
@@ -166,7 +166,7 @@ a:focus-visible {
 
 .hero__content {
 	position: absolute;
-	top: 48.5%;
+	top: 45.5%;
 	left: 50%;
 	width: min(760px, 100%);
 	margin: 0;
@@ -245,7 +245,7 @@ a:focus-visible {
 	width: 132px;
 	aspect-ratio: 1;
 	place-items: center;
-	margin: 24px auto 0;
+	margin: 36px auto 0;
 	border: 1px solid rgba(211, 174, 112, .54);
 	border-radius: 50%;
 	background: radial-gradient(circle, rgba(255, 255, 255, .08), rgba(9, 36, 61, .14) 68%);
@@ -420,7 +420,7 @@ a:focus-visible {
 
 	.header__social {
 		gap: 10.4px;
-		margin-top: 24px;
+		margin-top: 44px;
 	}
 
 	.header__social .fa {
@@ -444,6 +444,7 @@ a:focus-visible {
 	}
 
 	.hero__content {
+		top: 38%;
 		margin: 0;
 	}
 
@@ -473,7 +474,7 @@ a:focus-visible {
 
 	.clock-loader {
 		width: 116px;
-		margin-top: 24px;
+		margin-top: 44px;
 	}
 
 	.clock-loader__face {
