@@ -1,0 +1,19 @@
+.balanced-page .hero__content {
+	top: 45.5%;
+}
+
+.balanced-page .clock-loader,
+.balanced-page .header__social {
+	margin-top: 36px;
+}
+
+@media (max-width: 640px) {
+	.balanced-page .hero__content {
+		top: 38%;
+	}
+
+	.balanced-page .clock-loader,
+	.balanced-page .header__social {
+		margin-top: 44px;
+	}
+}

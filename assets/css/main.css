@@ -134,7 +134,7 @@ a:focus-visible {
 	align-items: center;
 	justify-content: center;
 	gap: 38.6px;
-	margin: 47px auto 0;
+	margin: 24px auto 0;
 }
 
 .header__social a {
@@ -166,7 +166,7 @@ a:focus-visible {
 
 .hero__content {
 	position: absolute;
-	top: 45%;
+	top: 48.5%;
 	left: 50%;
 	width: min(760px, 100%);
 	margin: 0;
@@ -245,7 +245,7 @@ a:focus-visible {
 	width: 132px;
 	aspect-ratio: 1;
 	place-items: center;
-	margin: 40px auto 0;
+	margin: 24px auto 0;
 	border: 1px solid rgba(211, 174, 112, .54);
 	border-radius: 50%;
 	background: radial-gradient(circle, rgba(255, 255, 255, .08), rgba(9, 36, 61, .14) 68%);
@@ -473,7 +473,7 @@ a:focus-visible {
 
 	.clock-loader {
 		width: 116px;
-		margin-top: 32px;
+		margin-top: 24px;
 	}
 
 	.clock-loader__face {
