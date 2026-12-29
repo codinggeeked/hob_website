@@ -1,7 +1,7 @@
 :root {
-	--navy: #09243d;
+	--navy: #061b2d;
 	--blue: #79c5e8;
-	--gold: #d3ae70;
+	--gold: #b7d9e8;
 	--white: #fff;
 }
 
@@ -51,10 +51,10 @@ a:focus-visible {
 	position: absolute;
 	z-index: -2;
 	inset: 0;
-	background-image: url("../img/PMOF8559.jpg.jpeg");
+	background-image: url("../img/9 Messika - Corporate - Savoir Faire 2026 - Okavango Blue - Rough Diamond - Still Life - 16_9 © Messika.jpg");
 	background-position: center 42%;
 	background-size: cover;
-	opacity: .82;
+	opacity: .9;
 	transform: scale(1.04);
 	animation: horizon-drift 36s ease-in-out infinite alternate;
 	will-change: transform;
@@ -75,8 +75,8 @@ a:focus-visible {
 	z-index: -1;
 	inset: 0;
 	background:
-		linear-gradient(90deg, rgba(9, 36, 61, .78), rgba(9, 36, 61, .55) 54%, rgba(9, 36, 61, .3)),
-		linear-gradient(0deg, rgba(9, 36, 61, .55), transparent 56%, rgba(9, 36, 61, .45));
+		linear-gradient(90deg, rgba(4, 22, 38, .68), rgba(4, 22, 38, .43) 54%, rgba(4, 22, 38, .2)),
+		linear-gradient(0deg, rgba(4, 22, 38, .48), transparent 56%, rgba(4, 22, 38, .36));
 	content: "";
 }
 
@@ -84,8 +84,8 @@ a:focus-visible {
 	position: absolute;
 	z-index: 1;
 	inset: 18px;
-	border: 1px solid rgba(211, 174, 112, .3);
-	box-shadow: inset 0 0 0 5px rgba(211, 174, 112, .035);
+	border: 1px solid rgba(183, 217, 232, .36);
+	box-shadow: inset 0 0 0 5px rgba(183, 217, 232, .04);
 	content: "";
 	pointer-events: none;
 }
@@ -143,7 +143,7 @@ a:focus-visible {
 	height: 55.2px;
 	align-items: center;
 	justify-content: center;
-	border: 1px solid rgba(211, 174, 112, .48);
+	border: 1px solid rgba(183, 217, 232, .62);
 	border-radius: 50%;
 	background: rgba(255, 250, 242, .92);
 	color: var(--navy);
@@ -246,10 +246,10 @@ a:focus-visible {
 	aspect-ratio: 1;
 	place-items: center;
 	margin: 36px auto 0;
-	border: 1px solid rgba(211, 174, 112, .54);
+	border: 1px solid rgba(183, 217, 232, .7);
 	border-radius: 50%;
 	background: radial-gradient(circle, rgba(255, 255, 255, .08), rgba(9, 36, 61, .14) 68%);
-	box-shadow: 0 0 28px rgba(211, 174, 112, .12), inset 0 0 18px rgba(255, 255, 255, .08);
+	box-shadow: 0 0 28px rgba(121, 197, 232, .18), inset 0 0 18px rgba(255, 255, 255, .08);
 }
 
 .clock-loader__face {
@@ -261,7 +261,7 @@ a:focus-visible {
 	background:
 		radial-gradient(circle, transparent 0 74%, rgba(240, 223, 194, .72) 75% 76%, transparent 77%),
 		repeating-conic-gradient(from -1deg, rgba(240, 223, 194, .8) 0deg 1deg, transparent 1deg 30deg);
-	box-shadow: inset 0 0 20px rgba(211, 174, 112, .12);
+	box-shadow: inset 0 0 20px rgba(121, 197, 232, .16);
 }
 
 .clock-loader__hand {
@@ -305,7 +305,7 @@ a:focus-visible {
 	border: 1px solid var(--navy);
 	border-radius: 50%;
 	background: #f0dfc2;
-	box-shadow: 0 0 8px rgba(211, 174, 112, .55);
+	box-shadow: 0 0 8px rgba(121, 197, 232, .65);
 	transform: translate(-50%, -50%);
 }
 
@@ -317,7 +317,7 @@ a:focus-visible {
 	width: 32px;
 	height: 32px;
 	place-items: center;
-	border: 1px solid rgba(211, 174, 112, .68);
+	border: 1px solid rgba(183, 217, 232, .78);
 	border-radius: 50%;
 	background: rgba(9, 36, 61, .94);
 	color: #f0dfc2;
@@ -355,7 +355,7 @@ a:focus-visible {
 	justify-content: center;
 	flex-direction: column;
 	gap: 5px;
-	border: 1px solid rgba(255, 255, 255, .38);
+	border: 1px solid rgba(183, 217, 232, .52);
 	border-radius: 50%;
 	color: rgba(255, 255, 255, .9);
 }
@@ -363,7 +363,7 @@ a:focus-visible {
 .hero__seal::before {
 	position: absolute;
 	inset: 6px;
-	border: 1px solid rgba(255, 255, 255, .2);
+	border: 1px solid rgba(183, 217, 232, .28);
 	border-radius: 50%;
 	content: "";
 }
@@ -439,8 +439,8 @@ a:focus-visible {
 
 	.hero::before {
 		background:
-			linear-gradient(0deg, rgba(9, 36, 61, .72), rgba(9, 36, 61, .46) 60%, rgba(9, 36, 61, .7)),
-			linear-gradient(90deg, rgba(9, 36, 61, .45), transparent);
+			linear-gradient(0deg, rgba(4, 22, 38, .64), rgba(4, 22, 38, .34) 60%, rgba(4, 22, 38, .58)),
+			linear-gradient(90deg, rgba(4, 22, 38, .38), transparent);
 	}
 
 	.hero__content {

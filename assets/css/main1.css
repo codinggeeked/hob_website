@@ -1,0 +1,471 @@
+:root {
+	--navy: #041524;
+	--navy-deep: #020c16;
+	--blue: #79c5e8;
+	--ice: #b7d9e8;
+	--champagne: #e4c58e;
+	--champagne-light: #f3e5c8;
+	--ivory: #f7f4ee;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	min-width: 320px;
+	min-height: 100%;
+	background: var(--navy-deep);
+}
+
+body {
+	min-width: 320px;
+	min-height: 100vh;
+	margin: 0;
+	color: var(--ivory);
+	font-family: "DM Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+a:focus-visible {
+	outline: 1px solid var(--champagne);
+	outline-offset: 5px;
+}
+
+@keyframes luxury-reveal {
+	from {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Logo anchored 10% from top with equal stretched vertical spacing */
+.hero {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	min-height: 100svh;
+	align-items: center;
+	justify-content: space-between;
+	overflow: hidden;
+	padding: clamp(56px, 10svh, 110px) 24px clamp(64px, 12svh, 130px);
+	background: var(--navy-deep);
+	isolation: isolate;
+}
+
+.hero__art {
+	position: absolute;
+	z-index: -2;
+	inset: 0;
+	background-image: url("../img/9 Messika - Corporate - Savoir Faire 2026 - Okavango Blue - Rough Diamond - Still Life - 16_9 © Messika.jpg");
+	background-position: center 42%;
+	background-size: cover;
+	opacity: .88;
+	transform: scale(1.04);
+	animation: horizon-drift 40s ease-in-out infinite alternate;
+	will-change: transform;
+}
+
+@keyframes horizon-drift {
+	from {
+		transform: scale(1.04) translate3d(-.25%, 0, 0);
+	}
+	to {
+		transform: scale(1.08) translate3d(.25%, -.25%, 0);
+	}
+}
+
+.hero::before {
+	position: absolute;
+	z-index: -1;
+	inset: 0;
+	background:
+		radial-gradient(circle at 50% 48%, rgba(4, 21, 36, .64) 0%, rgba(2, 12, 22, .36) 48%, rgba(2, 12, 22, .8) 100%),
+		linear-gradient(180deg, rgba(2, 12, 22, .68) 0%, transparent 28%, transparent 72%, rgba(2, 12, 22, .78) 100%);
+	content: "";
+}
+
+.hero::after {
+	position: absolute;
+	z-index: 1;
+	inset: 18px;
+	border: 1px solid rgba(228, 197, 142, .25);
+	box-shadow: inset 0 0 0 6px rgba(183, 217, 232, .03);
+	content: "";
+	pointer-events: none;
+}
+
+/* Logo Block */
+.header {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	padding: 0;
+	animation: luxury-reveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.header__left {
+	display: flex;
+	justify-content: center;
+}
+
+.brand {
+	display: block;
+	transition: opacity .4s ease;
+}
+
+.brand:hover {
+	opacity: .85;
+}
+
+.brand__logo {
+	display: block;
+	width: clamp(148px, 14vw, 185px);
+	height: auto;
+	object-fit: contain;
+	filter: drop-shadow(0 10px 24px rgba(0, 0, 0, .35));
+}
+
+/* Dissolves wrapper so h1, clock, and social icons distribute evenly */
+.hero__content {
+	display: contents;
+}
+
+.hero h1 {
+	position: relative;
+	z-index: 2;
+	margin: 0;
+	text-align: center;
+	color: var(--ivory);
+	font-family: "Playfair Display", Georgia, serif;
+	font-size: clamp(42px, 5.8vw, 72px);
+	font-weight: 400;
+	letter-spacing: .02em;
+	line-height: 1.05;
+	text-shadow: 0 8px 32px rgba(2, 12, 22, .65);
+	animation: luxury-reveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) .15s both;
+}
+
+/* Horological Luxury Timepiece Dial */
+.clock-wrapper {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin: 0;
+	animation: luxury-reveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) .3s both;
+}
+
+.clock-loader {
+	position: relative;
+	display: grid;
+	width: 124px;
+	aspect-ratio: 1;
+	place-items: center;
+	margin: 0;
+	border: 1px solid rgba(228, 197, 142, .45);
+	border-radius: 50%;
+	background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, .09), rgba(4, 21, 36, .55) 72%);
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+	box-shadow:
+		0 12px 32px rgba(0, 0, 0, .35),
+		inset 0 0 16px rgba(228, 197, 142, .12);
+}
+
+.clock-loader__face {
+	position: relative;
+	width: 100px;
+	aspect-ratio: 1;
+	border: 1px solid rgba(228, 197, 142, .35);
+	border-radius: 50%;
+	background:
+		radial-gradient(circle, transparent 0 74%, rgba(228, 197, 142, .38) 75% 76%, transparent 77%),
+		repeating-conic-gradient(from -0.75deg, rgba(243, 229, 200, .75) 0deg 1.5deg, transparent 1.5deg 30deg);
+	box-shadow: inset 0 0 18px rgba(2, 12, 22, .65);
+}
+
+.clock-loader__hand {
+	position: absolute;
+	bottom: 50%;
+	left: 50%;
+	display: block;
+	border-radius: 99px;
+	transform: translateX(-50%) rotate(0deg);
+	transform-origin: 50% 100%;
+}
+
+.clock-loader__hand--hour {
+	width: 2.5px;
+	height: 24%;
+	background: var(--ivory);
+	animation: clock-turn 43200s steps(720, end) infinite;
+}
+
+.clock-loader__hand--minute {
+	width: 1.5px;
+	height: 35%;
+	background: var(--champagne-light);
+	animation: clock-turn 3600s steps(60, end) infinite;
+}
+
+.clock-loader__hand--second {
+	width: 1px;
+	height: 42%;
+	background: var(--champagne);
+	box-shadow: 0 0 8px rgba(228, 197, 142, .8);
+	animation: clock-turn 60s steps(60, end) infinite;
+}
+
+.clock-loader__pin {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 7px;
+	height: 7px;
+	border: 1px solid var(--navy-deep);
+	border-radius: 50%;
+	background: var(--champagne);
+	box-shadow: 0 0 8px rgba(228, 197, 142, .6);
+	transform: translate(-50%, -50%);
+}
+
+.clock-sound {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	display: grid;
+	width: 30px;
+	height: 30px;
+	place-items: center;
+	border: 1px solid rgba(228, 197, 142, .55);
+	border-radius: 50%;
+	background: var(--navy);
+	color: var(--champagne-light);
+	cursor: pointer;
+	font-size: 11px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, .4);
+	transition: background-color .3s ease, color .3s ease, transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+
+.clock-sound:hover {
+	transform: scale(1.08);
+	border-color: var(--champagne);
+	background: var(--champagne);
+	color: var(--navy-deep);
+}
+
+.clock-sound.is-active {
+	border-color: var(--champagne);
+	background: rgba(228, 197, 142, .22);
+	color: var(--champagne);
+	box-shadow: 0 0 14px rgba(228, 197, 142, .3);
+}
+
+.clock-sound:focus-visible {
+	outline: 1px solid var(--champagne);
+	outline-offset: 3px;
+}
+
+@keyframes clock-turn {
+	to {
+		transform: translateX(-50%) rotate(360deg);
+	}
+}
+
+/* Bespoke Smoked-Glass & Champagne Social Medallions */
+.header__social {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 28px;
+	margin: 0;
+	animation: luxury-reveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) .45s both;
+}
+
+.header__social a {
+	position: relative;
+	display: flex;
+	width: 46px;
+	height: 46px;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid rgba(228, 197, 142, .38);
+	border-radius: 50%;
+	background: rgba(4, 21, 36, .45);
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
+	color: var(--champagne-light);
+	box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+	transition: border-color .35s ease, background-color .35s ease, transform .35s ease, box-shadow .35s ease;
+}
+
+.header__social a::before {
+	position: absolute;
+	inset: 3px;
+	border: 1px solid rgba(228, 197, 142, .14);
+	border-radius: 50%;
+	content: "";
+	pointer-events: none;
+}
+
+.header__social a:hover {
+	transform: translateY(-3px);
+	border-color: var(--champagne);
+	background: rgba(228, 197, 142, .14);
+	box-shadow: 0 10px 26px rgba(0, 0, 0, .35), 0 0 16px rgba(228, 197, 142, .16);
+}
+
+.header__social .fa {
+	color: var(--champagne-light);
+	font-size: 16px;
+	transition: color .35s ease;
+}
+
+.header__social a:hover .fa {
+	color: #fff;
+}
+
+/* Bottom Right Botswana Diamond Seal */
+.hero__seal {
+	position: absolute;
+	z-index: 2;
+	right: clamp(28px, 5vw, 72px);
+	bottom: 38px;
+	display: flex;
+	width: 114px;
+	height: 114px;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	gap: 5px;
+	border: 1px solid rgba(228, 197, 142, .38);
+	border-radius: 50%;
+	background: rgba(4, 21, 36, .35);
+	backdrop-filter: blur(4px);
+	-webkit-backdrop-filter: blur(4px);
+	color: rgba(247, 244, 238, .85);
+	animation: luxury-reveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) .6s both;
+}
+
+.hero__seal::before {
+	position: absolute;
+	inset: 6px;
+	border: 1px solid rgba(228, 197, 142, .18);
+	border-radius: 50%;
+	content: "";
+}
+
+.hero__seal svg {
+	width: 36px;
+	height: 36px;
+	color: var(--champagne);
+}
+
+.hero__seal span {
+	font-size: 5.5px;
+	letter-spacing: .24em;
+	text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+	.hero {
+		min-height: 680px;
+		min-height: max(680px, 100svh);
+		padding: 10svh 23px 135px;
+	}
+
+	.brand__logo {
+		width: 140px;
+	}
+
+	.hero__art {
+		background-position: 50% 42%;
+	}
+
+	.hero h1 {
+		font-size: clamp(38px, 10vw, 56px);
+	}
+
+	.clock-loader {
+		width: 108px;
+	}
+
+	.clock-loader__face {
+		width: 86px;
+	}
+
+	.header__social {
+		gap: 18px;
+	}
+
+	.header__social a {
+		width: 42px;
+		height: 42px;
+	}
+
+	.header__social .fa {
+		font-size: 15px;
+	}
+
+	.hero__seal {
+		right: 26px;
+		bottom: 32px;
+		width: 82px;
+		height: 82px;
+		gap: 3px;
+	}
+
+	.hero__seal::before {
+		inset: 4px;
+	}
+
+	.hero__seal svg {
+		width: 24px;
+		height: 24px;
+	}
+
+	.hero__seal span {
+		font-size: 4.5px;
+	}
+}
+
+@media (max-width: 360px) {
+	.header__social {
+		gap: 12px;
+	}
+
+	.header__social a {
+		width: 38px;
+		height: 38px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		animation: none !important;
+		scroll-behavior: auto !important;
+		transition-duration: .01ms !important;
+	}
+
+	.hero__art {
+		transform: scale(1.04);
+	}
+}
